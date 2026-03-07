@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body{
+            color: white;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+padding: 20px 50px;
+animation: slideDown 1s ease-in-out;
+        }
+        header h1{
+            font-size: 24px;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+        nav a:hover{
+            color: #ffd700;
+        }
+        .hero{
+            display: flex;
+            justify-content:space-between ;
+            align-items: center;
+            padding: 80px 50px;
+            min-height: 90vh;
+        }
+        .hero-text{
+            max-width: 500px;
+            animation: fadeInLeft 1.5s ease-in-out;
+        }
+        .hero-text h2{
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+        hero-text p{
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        .btn{
+            display: inline-block;
+            padding: 15px 25px;
+            background: #ffd700;
+            color: black;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn:hover{
+            background: white;
+            transform: scale(1.1);
+        }
+        .her-image{
+            animation: float 3s ease-in-out infinite;
+        }
+        .hero-image img{
+            width: 350px;
+        }
+        /*animation*/
+        @keyframes slideDown {
+            from{transform:translateY(-100) ;
+            opacity: 0;
+        }
+       to{
+        transform: translateY(0);
+        opacity: 1;
+       }     
+        }
+        @keyframes fadeInLeft {
+            from{transform: translateX(-100);
+            opacity: 0;}
+            to{
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        @keyframes float {
+            0%, 100%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(-20px);
+            }
+            
+        }
+        @media (max-width:768px) {
+            .hero{
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-image img{
+                width: 250px;
+                margin-top: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Brand</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Build Modern Websites Easily</h2>
+            <p>
+                Create beautiful and responsive website using HTML, CSS and 
+                Javascript with smooth animations and proffessional layouts
+            </p>
+            <a href="#" class="btn">Get started</a>
+        </div>
+        <div class="hero-image">
+            <img src="FSVB5244.PNG" alt="">
+        </div>
+
+    </section>
+</body>
+</html>

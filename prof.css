@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/*animated Gradient background*/
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(-45deg, #4e73df, #1cc88a, #36b9cc, #f6c23e);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+/*background animation*/
+@keyframes gradientBG {
+    0%{background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
+}
+/*card*/
+.card{
+    background: #fff;
+    width: 320px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+animation: slideUp 1s ease forwards;
+}
+/*card animation*/
+@keyframes slideUp {
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+    from{
+        transform: translateY(50px);
+        opacity: 0;
+    }
+}
+/*profile image*/
+.profile-img img{
+    width: 120px;
+    border-radius: 50%;
+    border: 5px solid #4e73df;
+    margin-bottom: 15px;
+    animation: pop 1.5s ease;
+}
+@keyframes pop {
+    0%{transform: scale(0);}
+    80%{transform: scale(1.2);}
+    100%{transform: scale(1);}
+}
+h2{
+    margin-bottom: 5px;
+}
+.title{
+    color: grey;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+.bio{
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+/* social links*/
+.socials a{
+    text-decoration: none;
+    margin: 0 10px;
+    color: #4e73df;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.socials a:hover{
+    color: #1cc88a;
+}
+/*button*/
+.btn{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #4e73df;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn:hover{
+    background: #1cc88a;
+    transform: scale(1.1);
+}
